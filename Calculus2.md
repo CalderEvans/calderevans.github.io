@@ -12,6 +12,12 @@ layout: default
 During my undergraduate studies I served as the lead Peer Math Assistant for NAU's [Math Achievement Program](https://in.nau.edu/academic-success-centers/math-achievement-program). Below is a list a resources and practice problems that I created for my students. 
 <p style="font-size: 30px; text-align: left; font-weight: bold"> Area Between Curves </p>
 <b>1.</b> Calculate the area between the curves <span style="color: blue;"> $x=y^2+1$ </span> and <span style="color: red;">$x=9-y^2$</span>. 
+<div class="answer-check" data-answer="64/3">
+  <input type="text" placeholder="Your answer (e.g. 5/3)">
+  <button type="button">Check</button>
+  <span class="feedback"></span>
+</div>
+
 <details>
   <summary> Show Solution </summary>
   <p>
@@ -55,6 +61,12 @@ During my undergraduate studies I served as the lead Peer Math Assistant for NAU
 <br>
 
 <b> 2. </b> Calculate the area between the curves <span style="color: blue" > $y=4x$ </span>, <span style="color: red"> $y=2x^2$ </span>, and <span style="color: green"> $x=3$</span>. 
+<div class="answer-check" data-answer="16/3">
+  <input type="text" placeholder="Your answer (e.g. 5/3)">
+  <button type="button">Check</button>
+  <span class="feedback"></span>
+</div>
+
 <details>
   <summary> Show Solution </summary>
   <p>
@@ -92,3 +104,5 @@ During my undergraduate studies I served as the lead Peer Math Assistant for NAU
 <br>
 <br>
 <br>
+
+<script src="{{ site.baseurl }}/js/answer-check.js"></script>
