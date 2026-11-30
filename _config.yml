@@ -2,7 +2,7 @@ name: 'Calder Evans'
 description: 'Mathematics Website'
 tagline: 'Math!'
 url: 'http://calderevans.github.io'
-baseurl: '/math'
+baseurl: ''
 paginate: 10
 
 markdown: kramdown
