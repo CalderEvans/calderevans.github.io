@@ -40,7 +40,7 @@ As a part of my final Undergraduate Analysis Course, Topology, I prepared and ga
 
 <b style="font-size: 20px;" >April 25, 2025:</b>
 
-I gave an oral [presentation (PDF)]({{ site.baseurl }}/files/QuantumColoringSlidesUGrads.pdf) at NAU's Undergraduate Symposium on my Undergraduate Research with Taylor Smith and Assistant Professor Samuel J. Harris on the Quantum Coloring of Graphs. This presentation was also given at the Friday Afternoon Mathematics Undergraduate Symposium (FAMUS) on April 18th 2025. I also gave a poster presentation on the same topic later during the Symposium. 
+I gave an oral [presentation (PDF)]({{ site.baseurl }}/files/QuantumColoringSlidesUGrads.pdf) at NAU's Undergraduate Symposium on my Undergraduate Research with Taylor Smith and Assistant Professor Samuel J. Harris on the Quantum Coloring of Graphs. I also gave a poster presentation on the same topic later during the Symposium. This presentation was also given at the Friday Afternoon Mathematics Undergraduate Symposium (FAMUS) on April 18th 2025. 
 <details>
   <summary> View Presentation </summary>
   <p>
