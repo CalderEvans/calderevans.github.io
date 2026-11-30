@@ -92,7 +92,7 @@ layout: default
   <div class="cv-entry">
     <div class="cv-row cv-sub cv-indent"><span class="cv-left">Quantitative Reasoning</span><span class="cv-right">August 2025 – May 2026</span></div>
     <ul>
-      <li>Full instructor of record for two sections of MAT 114 with enrollments of 36 students per section per semester.</li>
+      <li>Full instructor of record for two sections of MAT 114 with enrollments of 36 students per section per semester</li>
       <li>Prepared lectures and in class activities, held office hours, and guided students during lab work</li>
       <li>Grade homework, written exams, and digital exams while providing thoughtful feedback to help students understand their mistakes and perform better on future assignments and exams</li>
       <li>Create daily presentations to communicate course content to students efficiently</li>
@@ -116,7 +116,7 @@ layout: default
     <div class="cv-row cv-org"><span class="cv-left">High School Math Tutor – NAU Upward Bound Math and Science</span><span class="cv-right">Virtual</span></div>
     <div class="cv-row cv-sub cv-indent"><span class="cv-left">Algebra / Pre-Calculus / Calculus / Geometry</span><span class="cv-right">August 2024 – December 2025</span></div>
     <ul>
-      <li>Provided help for students with math related homework questions and assignments virtually through zoom</li>
+      <li>Provided help for students with math related homework questions and assignments virtually through Zoom</li>
       <li>Monitored students understanding and provided additional resources or practice problems</li>
     </ul>
   </div>
