@@ -17,7 +17,7 @@ During my undergraduate studies I served as the lead Peer Math Assistant for NAU
   <button type="button">Check</button>
   <span class="feedback"></span>
 </div>
-
+<br>
 <details>
   <summary> Show Solution </summary>
   <p>
@@ -66,7 +66,7 @@ During my undergraduate studies I served as the lead Peer Math Assistant for NAU
   <button type="button">Check</button>
   <span class="feedback"></span>
 </div>
-
+<br>
 <details>
   <summary> Show Solution </summary>
   <p>
