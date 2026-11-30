@@ -61,13 +61,11 @@ During my undergraduate studies I served as the lead Peer Math Assistant for NAU
 <br>
 
 <b> 2. </b> Calculate the area between the curves <span style="color: blue" > $y=4x$ </span>, <span style="color: red"> $y=2x^2$ </span>, and <span style="color: green"> $x=3$</span>. 
-<p style="text-align: center">
 <div class="answer-check" data-answer="16/3">
   <input type="text" placeholder="Your answer (e.g. 5/3 or 2.13)">
   <button type="button">Check</button>
   <span class="feedback"></span>
 </div>
-</p>
 <br>
 <details>
   <summary> Show Solution </summary>
