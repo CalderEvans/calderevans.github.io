@@ -83,8 +83,7 @@ layout: default
     <div class="cv-row cv-sub cv-indent"><span class="cv-left">Finite Mathematics – Business Calculus</span><span class="cv-right">August 2026 – May 2027</span></div>
     <ul>
       <li>Full instructor of record for one section on MAT 121 with an enrollment of 40 students per semester.</li>
-      <li>Prepared lectures and in class activities, held office hours,</li>
-      <li>Wrote, proctored, and grades 4 midterm exams and a final exam</li>
+      <li>Prepared lectures and in class activities, held office hours, wrote, proctored, and grades 4 midterm exams and a final exam</li>
       <li>Maintain active communication with students on their grade and their learning progression</li>
       <li>Regularly collaborated with Course Coordination team to provide consistent instructional expectations for all MAT 121 sections</li>
     </ul>
