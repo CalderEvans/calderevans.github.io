@@ -1,5 +1,5 @@
 ---
-title: CV
+title: Resume
 author: Calder Evans
 layout: default
 ---
