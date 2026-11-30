@@ -80,7 +80,7 @@ layout: default
   <h2>Work Experience</h2>
   <div class="cv-entry">
     <div class="cv-row cv-org"><span class="cv-left">Graduate Student Instructor – NAU Department of Mathematics and Statistics</span><span class="cv-right">Flagstaff, AZ</span></div>
-    <div class="cv-row cv-sub cv-indent"><span class="cv-left">Finite Mathematics – Business Calculus</span><span class="cv-right">August 2026 – Present</span></div>
+    <div class="cv-row cv-sub cv-indent"><span class="cv-left">Finite Mathematics – Business Calculus</span><span class="cv-right">August 2026 – May 2027</span></div>
     <ul>
       <li>Full instructor of record for one section on MAT 121 with an enrollment of 40 students per semester.</li>
       <li>Prepared lectures and in class activities, held office hours,</li>
