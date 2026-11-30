@@ -44,8 +44,8 @@ layout: default
 <div style="margin-top: 40px;"></div>
 <p style="font-size: 20px; text-align: center;">Flagstaff, AZ | <a href="mailto:cme332@nau.edu">cme332@nau.edu</a> </p>
 
-<h2>Profile</h2>
-  <p>Adaptable graduate student and instructor with knowledge of classroom management, course design, and curriculum development. Aiming to leverage my abilities to fulfill the position.</p>
+<!-- <h2>Profile</h2>
+  <p>Adaptable graduate student and instructor with knowledge of classroom management, course design, and curriculum development. Aiming to leverage my abilities to fulfill the position.</p> -->
 
   <h2>Education</h2>
   <div class="cv-entry">
