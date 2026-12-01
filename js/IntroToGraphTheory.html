@@ -1,0 +1,56 @@
+---
+layout: default
+title: Intro To Graph Theory
+permalink: /GraphTheory/IntrotoGraphTheory
+---
+
+<style>
+  .definition {
+    border: 5px solid #fac089;
+    border-radius: 6px;
+    padding: 12px 18px;
+    margin: 20px 0;
+    background-color: #FFF4DD
+  }
+  .definition .definition-label {
+    font-weight: bold;
+    color: black;
+    background: none;
+    padding: 0;
+  }
+</style>
+
+<div style="margin-top: 30px;"></div>
+<p style="font-size: 25px; text-align: center;  font-weight: bold"> An Introduction to Graph Theory </p>
+<div style="margin-top: 30px;"></div>
+
+<div class="definition">
+<span class="definition-label"> <strong> Definition:</strong> </span> A $graph$, $G$, is a collection of vertices, $V(G)$, and a collection of edges, $E(G)$, that connect a possibly empty subset of vertices.
+</div>
+
+<svg class="centered" viewBox="0 0 400 400" width="400" height="400" style="background-color:#FFF4DD; border-radius:16px">
+  <defs>
+    <mask id="examplemask" maskUnits="userSpaceOnUse" x="0" y="0" width="400" height="400">
+      <rect x="0" y="0" width="400" height="400" fill="white"/>
+      <circle cx="150" cy="200"   r="16" fill="black"/>
+      <circle cx="200" cy="286.6" r="16" fill="black"/>
+      <circle cx="250" cy="200"   r="16" fill="black"/>
+    </mask>
+  </defs>
+
+  <line x1="200" y1="113.4" x2="100" y2="286.6" stroke="black" stroke-width="2" mask="url(#examplemask)"/>
+  <line x1="100" y1="286.6" x2="300" y2="286.6" stroke="black" stroke-width="2" mask="url(#examplemask)"/>
+  <line x1="300" y1="286.6" x2="200" y2="113.4" stroke="black" stroke-width="2" mask="url(#examplemask)"/>
+
+  <circle cx="200" cy="113.4" r="20" fill="#FFD278" stroke="orange" stroke-width="2"/>
+  <circle cx="100" cy="286.6" r="20" fill="#FFD278" stroke="orange" stroke-width="2"/>
+  <circle cx="300" cy="286.6" r="20" fill="#FFD278" stroke="orange" stroke-width="2"/>
+
+  <text x="200" y="113.4" text-anchor="middle" dominant-baseline="central" font-size="26">3</text>
+  <text x="100" y="286.6" text-anchor="middle" dominant-baseline="central" font-size="26">0</text>
+  <text x="300" y="286.6" text-anchor="middle" dominant-baseline="central" font-size="26">2</text>
+
+  <text x="150" y="200"   text-anchor="middle" dominant-baseline="central" font-size="26">3</text>
+  <text x="200" y="286.6" text-anchor="middle" dominant-baseline="central" font-size="26">2</text>
+  <text x="250" y="200"   text-anchor="middle" dominant-baseline="central" font-size="26">1</text>
+</svg>
