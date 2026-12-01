@@ -20,18 +20,43 @@ permalink: /GraphTheory/IntrotoGraphTheory
   }
   .graph-row {
     display: flex;
-    flex-wrap: wrap;          /* stacks on very narrow screens */
+    flex-wrap: wrap;
     justify-content: center;
-    align-items: center;
     gap: 16px;
     margin: 20px 0;
   }
-  .graph-row svg {
-    flex: 1 1 200px;          /* shrink/grow evenly, wrap below ~200px */
-    max-width: 400px;
-    height: auto;
+
+  /* shared look for every graph box */
+  figure.graph {
+    position: relative;
+    margin: 0;
     background-color: #FFF4DD;
     border-radius: 16px;
+  }
+  figure.graph svg {
+    display: block;
+    width: 100%;
+    height: 100%;
+  }
+  figure.graph figcaption {
+    position: absolute;
+    top: 12px;
+    left: 16px;
+    font-weight: bold;
+    font-size: 16px;
+  }
+
+  /* sizes */
+  .graph-row figure.graph {
+    width: 400px;
+    height: 400px;
+  }
+  figure.graph.wide {
+    width: 800px;
+    max-width: 100%;
+    aspect-ratio: 2 / 1;
+    height: auto;
+    margin: 20px auto;
   }
 </style>
 
@@ -47,44 +72,48 @@ Put simply, graphs are collections of edges (lines) and vertices (circles), and 
 <div style="margin-top: 30px;"></div>
 <p style="text-align: center;  font-weight: bold"> Here are 3 graphs </p>
 <div class="graph-row">
+    <!-- Graph 1: triangle -->
+    <figure class="graph">
+        <svg viewBox="0 0 400 400"> 
+            <line x1="200" y1="113.4" x2="100" y2="286.6" stroke="black" stroke-width="2"/>
+            <line x1="100" y1="286.6" x2="300" y2="286.6" stroke="black" stroke-width="2"/>
+            <line x1="300" y1="286.6" x2="200" y2="113.4" stroke="black" stroke-width="2"/>
+            <circle cx="200" cy="113.4" r="20" fill="#FFD278" stroke="orange" stroke-width="2"/>
+            <circle cx="100" cy="286.6" r="20" fill="#FFD278" stroke="orange" stroke-width="2"/>
+            <circle cx="300" cy="286.6" r="20" fill="#FFD278" stroke="orange" stroke-width="2"/>
+        </svg>
+    <figcaption>Triangle</figcaption>
+    </figure>
 
-  <!-- Graph 1: triangle -->
-  <svg viewBox="0 0 400 400">
-    <line x1="200" y1="113.4" x2="100" y2="286.6" stroke="black" stroke-width="2"/>
-    <line x1="100" y1="286.6" x2="300" y2="286.6" stroke="black" stroke-width="2"/>
-    <line x1="300" y1="286.6" x2="200" y2="113.4" stroke="black" stroke-width="2"/>
+    <!-- Graph 2: path on 3 vertices -->
+    <figure class="graph">
+        <svg viewBox="0 0 400 400">
+            <line x1="100" y1="200" x2="200" y2="200" stroke="black" stroke-width="2"/>
+            <line x1="200" y1="200" x2="300" y2="200" stroke="black" stroke-width="2"/>
+            <circle cx="100" cy="200" r="20" fill="#FFD278" stroke="orange" stroke-width="2"/>
+            <circle cx="200" cy="200" r="20" fill="#FFD278" stroke="orange" stroke-width="2"/>
+            <circle cx="300" cy="200" r="20" fill="#FFD278" stroke="orange" stroke-width="2"/>
+        </svg>
+    <figcaption>Triangle</figcaption>
+    </figure>
 
-    <circle cx="200" cy="113.4" r="20" fill="#FFD278" stroke="orange" stroke-width="2"/>
-    <circle cx="100" cy="286.6" r="20" fill="#FFD278" stroke="orange" stroke-width="2"/>
-    <circle cx="300" cy="286.6" r="20" fill="#FFD278" stroke="orange" stroke-width="2"/>
-  </svg>
-  <figcaption>Triangle</figcaption>
-
-  <!-- Graph 2: path on 3 vertices -->
-  <svg viewBox="0 0 400 400">
-    <line x1="100" y1="200" x2="200" y2="200" stroke="black" stroke-width="2"/>
-    <line x1="200" y1="200" x2="300" y2="200" stroke="black" stroke-width="2"/>
-    <circle cx="100" cy="200" r="20" fill="#FFD278" stroke="orange" stroke-width="2"/>
-    <circle cx="200" cy="200" r="20" fill="#FFD278" stroke="orange" stroke-width="2"/>
-    <circle cx="300" cy="200" r="20" fill="#FFD278" stroke="orange" stroke-width="2"/>
-  </svg>
-  <figcaption>Triangle</figcaption>
-
-  <!-- Graph 3: tree on 6 vertices -->
-  <svg viewBox="0 0 400 400">
-    <line x1="200" y1="50" x2="100" y2="200" stroke="black" stroke-width="2"/>
-    <line x1="200" y1="50" x2="300" y2="200" stroke="black" stroke-width="2"/>
-    <line x1="100" y1="200" x2="50" y2="350" stroke="black" stroke-width="2"/>
-    <line x1="100" y1="200" x2="150" y2="350" stroke="black" stroke-width="2"/>
-    <line x1="300" y1="200" x2="300" y2="350" stroke="black" stroke-width="2"/>
-    <circle cx="200" cy="50" r="20" fill="#FFD278" stroke="orange" stroke-width="2"/>
-    <circle cx="100" cy="200" r="20" fill="#FFD278" stroke="orange" stroke-width="2"/>
-    <circle cx="300" cy="200" r="20" fill="#FFD278" stroke="orange" stroke-width="2"/>
-    <circle cx="50" cy="350" r="20" fill="#FFD278" stroke="orange" stroke-width="2"/>
-    <circle cx="150" cy="350" r="20" fill="#FFD278" stroke="orange" stroke-width="2"/>
-    <circle cx="300" cy="350" r="20" fill="#FFD278" stroke="orange" stroke-width="2"/>
-  </svg>
-  <figcaption>Triangle</figcaption>
+    <!-- Graph 3: tree on 6 vertices -->
+     <figure class="graph">
+        <svg viewBox="0 0 400 400">
+            <line x1="200" y1="50" x2="100" y2="200" stroke="black" stroke-width="2"/>
+            <line x1="200" y1="50" x2="300" y2="200" stroke="black" stroke-width="2"/>
+            <line x1="100" y1="200" x2="50" y2="350" stroke="black" stroke-width="2"/>
+            <line x1="100" y1="200" x2="150" y2="350" stroke="black" stroke-width="2"/>
+            <line x1="300" y1="200" x2="300" y2="350" stroke="black" stroke-width="2"/>
+            <circle cx="200" cy="50" r="20" fill="#FFD278" stroke="orange" stroke-width="2"/>
+            <circle cx="100" cy="200" r="20" fill="#FFD278" stroke="orange" stroke-width="2"/>
+            <circle cx="300" cy="200" r="20" fill="#FFD278" stroke="orange" stroke-width="2"/>
+            <circle cx="50" cy="350" r="20" fill="#FFD278" stroke="orange" stroke-width="2"/>
+            <circle cx="150" cy="350" r="20" fill="#FFD278" stroke="orange" stroke-width="2"/>
+            <circle cx="300" cy="350" r="20" fill="#FFD278" stroke="orange" stroke-width="2"/>
+        </svg>
+    <figcaption>Triangle</figcaption>
+    </figure>
 </div>
 
 <!-- Shark -->
@@ -96,45 +125,45 @@ Put simply, graphs are collections of edges (lines) and vertices (circles), and 
 </style>
 <div style="margin-top: 60px;"></div>
 <p style="text-align: center;  font-weight: bold"> This is also a graph! </p>
-<svg class="centered" viewBox="0 0 800 400" width="800" height="400" style="background-color:#FFF4DD; border-radius:16px">
-  <!-- Edges -->
-  <g fill="none" stroke="black" stroke-width="2">
-    <path d="M475 282.5 L505 357.5"/>
-    <path d="M505 357.5 Q535.1 326.0 535 282.5"/>
-    <path d="M535 282.5 L655 222.5"/>
-    <path d="M655 222.5 L625 192.5"/>
-    <path d="M625 192.5 L685 192.5"/>
-    <path d="M685 192.5 Q706.1 165.6 715 132.5"/>
-    <path d="M715 132.5 Q580 118.7 445 132.5"/>
-    <path d="M445 132.5 Q427.9 78.2 383.5 42.5"/>
-    <path d="M383.5 42.5 Q382.9 91.8 355 132.5"/>
-    <path d="M355 132.5 L175 162.5"/>
-    <path d="M175 162.5 L85 72.5"/>
-    <path d="M85 72.5 Q119.7 127.9 130 192.5"/>
-    <path d="M130 192.5 Q119.7 257.1 85 312.5"/>
-    <path d="M85 312.5 L175 222.5"/>
-    <path d="M175 222.5 Q318.9 283.1 475 282.5"/>
-  </g>
-
-  <!-- Vertices -->
-  <g fill="#FFD278" stroke="orange" stroke-width="2">
-    <circle cx="475" cy="282.5" r="10"/>
-    <circle cx="505" cy="357.5" r="10"/>
-    <circle cx="535" cy="282.5" r="10"/>
-    <circle cx="655" cy="222.5" r="10"/>
-    <circle cx="625" cy="192.5" r="10"/>
-    <circle cx="685" cy="192.5" r="10"/>
-    <circle cx="715" cy="132.5" r="10"/>
-    <circle cx="445" cy="132.5" r="10"/>
-    <circle cx="383.5" cy="42.5" r="10"/>
-    <circle cx="355" cy="132.5" r="10"/>
-    <circle cx="175" cy="162.5" r="10"/>
-    <circle cx="85" cy="72.5" r="10"/>
-    <circle cx="130" cy="192.5" r="10"/>
-    <circle cx="85" cy="312.5" r="10"/>
-    <circle cx="175" cy="222.5" r="10"/>
-  </g>
-</svg>
+    <figure class="graph wide">
+        <svg viewBox="0 0 800 400">
+        <g fill="none" stroke="black" stroke-width="2">
+            <path d="M475 282.5 L505 357.5"/>
+            <path d="M505 357.5 Q535.1 326.0 535 282.5"/>
+            <path d="M535 282.5 L655 222.5"/>
+            <path d="M655 222.5 L625 192.5"/>
+            <path d="M625 192.5 L685 192.5"/>
+            <path d="M685 192.5 Q706.1 165.6 715 132.5"/>
+            <path d="M715 132.5 Q580 118.7 445 132.5"/>
+            <path d="M445 132.5 Q427.9 78.2 383.5 42.5"/>
+            <path d="M383.5 42.5 Q382.9 91.8 355 132.5"/>
+            <path d="M355 132.5 L175 162.5"/>
+            <path d="M175 162.5 L85 72.5"/>
+            <path d="M85 72.5 Q119.7 127.9 130 192.5"/>
+            <path d="M130 192.5 Q119.7 257.1 85 312.5"/>
+            <path d="M85 312.5 L175 222.5"/>
+            <path d="M175 222.5 Q318.9 283.1 475 282.5"/>
+        </g>
+        <g fill="#FFD278" stroke="orange" stroke-width="2">
+            <circle cx="475" cy="282.5" r="10"/>
+            <circle cx="505" cy="357.5" r="10"/>
+            <circle cx="535" cy="282.5" r="10"/>
+            <circle cx="655" cy="222.5" r="10"/>
+            <circle cx="625" cy="192.5" r="10"/>
+            <circle cx="685" cy="192.5" r="10"/>
+            <circle cx="715" cy="132.5" r="10"/>
+            <circle cx="445" cy="132.5" r="10"/>
+            <circle cx="383.5" cy="42.5" r="10"/>
+            <circle cx="355" cy="132.5" r="10"/>
+            <circle cx="175" cy="162.5" r="10"/>
+            <circle cx="85" cy="72.5" r="10"/>
+            <circle cx="130" cy="192.5" r="10"/>
+            <circle cx="85" cy="312.5" r="10"/>
+            <circle cx="175" cy="222.5" r="10"/>
+        </g>
+        </svg>
+    <figcaption>Shark with 15 vertices</figcaption>
+    </figure>
 <div style="margin-top: 10px;"></div>
 The length or curvature of an edge does not matter! Which vertices are connected to which other vertices by an edge is what matters. This graph is isomorphic to $C_{15}$, a cycle graph with 15 vertices.
 <div style="margin-top: 50px;"></div>
