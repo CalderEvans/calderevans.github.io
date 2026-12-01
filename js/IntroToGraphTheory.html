@@ -18,13 +18,13 @@ permalink: /GraphTheory/IntrotoGraphTheory
     background: none;
     padding: 0;
   }
-  .graph-row {
+    .graph-row {
     display: flex;
-    flex-wrap: wrap;
+    flex-wrap: nowrap;        /* was wrap: keep all three on one line */
     justify-content: center;
     gap: 16px;
     margin: 20px 0;
-  }
+    }
 
   /* shared look for every graph box */
   figure.graph {
@@ -36,7 +36,7 @@ permalink: /GraphTheory/IntrotoGraphTheory
   figure.graph svg {
     display: block;
     width: 100%;
-    height: 100%;
+    height: auto;
   }
   figure.graph figcaption {
     position: absolute;
@@ -47,10 +47,12 @@ permalink: /GraphTheory/IntrotoGraphTheory
   }
 
   /* sizes */
-  .graph-row figure.graph {
-    width: 400px;
-    height: 400px;
-  }
+    .graph-row figure.graph {
+    flex: 1 1 0;              /* share the row equally and shrink as needed */
+    min-width: 0;
+    max-width: 400px;         /* never bigger than 400 */
+    aspect-ratio: 1 / 1;      /* stay square */
+    }
   figure.graph.wide {
     width: 800px;
     max-width: 100%;
